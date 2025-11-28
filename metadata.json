@@ -1,0 +1,5 @@
+{
+  "name": "Storytime TTS",
+  "description": "A magical text-to-speech application that brings stories to life using Gemini 2.5 Flash TTS.",
+  "requestFramePermissions": []
+}
